@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/por314ug/app-java-1.git', branch: 'main'
+                git url: 'https://github.com/Mateooo67/app-java.git', branch: 'main'
             }
         }
 
